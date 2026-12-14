@@ -13,6 +13,8 @@ line-length = 100
 target-version = [
     "py311",
     "py312",
+    "py313",
+    "py314",
 ]
 
 [tool.pydocstyle]
